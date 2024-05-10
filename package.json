@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon .",
-    "start": "node ."
+    "dev": "node init && nodemon .",
+    "start": "node init && node ."
   },
   "author": "",
   "license": "ISC",
